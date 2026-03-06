@@ -1,0 +1,90 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "interface_name": "v2raytun",
+      "inet4_address": "172.19.0.1/30",
+      "mtu": 1500,
+      "auto_route": true,
+      "strict_route": true,
+      "sniff": true
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "PROXY",
+      "outbounds": [
+        "🚀 auto",
+        "RU-MTS",
+        "RU-MTS-2",
+        "RU-BEELINE",
+        "RU-BEELINE-2",
+        "RU-MEGAFON",
+        "DE-HETZNER",
+        "DE-HETZNER-2",
+        "DE-HETZNER-3",
+        "DE-HETZNER-4",
+        "DE-HETZNER-5",
+        "DE-HETZNER-6",
+        "FI-HETZNER",
+        "FI-HETZNER-2",
+        "FI-HETZNER-3",
+        "FI-HETZNER-4",
+        "FI-HETZNER-5",
+        "FI-HETZNER-6",
+        "FI-HETZNER-7",
+        "FI-HETZNER-8",
+        "FI-HETZNER-9",
+        "FI-HETZNER-10",
+        "FI-HETZNER-11",
+        "FI-HETZNER-12",
+        "FI-HETZNER-13"
+      ],
+      "default": "🚀 auto"
+    },
+    {
+      "type": "urltest",
+      "tag": "🚀 auto",
+      "outbounds": [
+        "RU-MTS",
+        "RU-MTS-2",
+        "RU-BEELINE",
+        "RU-BEELINE-2",
+        "RU-MEGAFON",
+        "DE-HETZNER",
+        "DE-HETZNER-2",
+        "DE-HETZNER-3",
+        "DE-HETZNER-4",
+        "DE-HETZNER-5",
+        "DE-HETZNER-6",
+        "FI-HETZNER",
+        "FI-HETZNER-2",
+        "FI-HETZNER-3",
+        "FI-HETZNER-4",
+        "FI-HETZNER-5",
+        "FI-HETZNER-6",
+        "FI-HETZNER-7",
+        "FI-HETZNER-8",
+        "FI-HETZNER-9",
+        "FI-HETZNER-10",
+        "FI-HETZNER-11",
+        "FI-HETZNER-12",
+        "FI-HETZNER-13"
+      ],
+      "url": "http://cp.cloudflare.com/",
+      "interval": "10m"
+    },
+    { "tag": "RU-MTS", "type": "vless", "server": "195.133.19.95", "server_port": 443, "uuid": "d3815194-6275-4f33-80b6-391456a73c09", "network": "tcp", "tls": { "enabled": true, "server_name": "yandex.ru", "reality": { "enabled": true, "public_key": "xYt-An6WxtQyDkZPlv3y2yl53PEzO9yCq1bAUAweDXg", "short_id": "7878" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "RU-MTS-2", "type": "vless", "server": "195.133.19.86", "server_port": 443, "uuid": "d3815194-6275-4f33-80b6-391456a73c09", "network": "tcp", "tls": { "enabled": true, "server_name": "yandex.ru", "reality": { "enabled": true, "public_key": "xYt-An6WxtQyDkZPlv3y2yl53PEzO9yCq1bAUAweDXg", "short_id": "7878" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "RU-BEELINE", "type": "vless", "server": "185.181.164.219", "server_port": 443, "uuid": "d3815194-6275-4f33-80b6-391456a73c09", "network": "tcp", "tls": { "enabled": true, "server_name": "yandex.ru", "reality": { "enabled": true, "public_key": "xYt-An6WxtQyDkZPlv3y2yl53PEzO9yCq1bAUAweDXg", "short_id": "7878" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "RU-BEELINE-2", "type": "vless", "server": "185.181.164.218", "server_port": 443, "uuid": "d3815194-6275-4f33-80b6-391456a73c09", "network": "tcp", "tls": { "enabled": true, "server_name": "yandex.ru", "reality": { "enabled": true, "public_key": "xYt-An6WxtQyDkZPlv3y2yl53PEzO9yCq1bAUAweDXg", "short_id": "7878" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "RU-MEGAFON", "type": "vless", "server": "80.78.253.154", "server_port": 443, "uuid": "d3815194-6275-4f33-80b6-391456a73c09", "network": "tcp", "tls": { "enabled": true, "server_name": "yandex.ru", "reality": { "enabled": true, "public_key": "xYt-An6WxtQyDkZPlv3y2yl53PEzO9yCq1bAUAweDXg", "short_id": "7878" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "DE-HETZNER", "type": "vless", "server": "144.76.121.233", "server_port": 443, "uuid": "c9020051-137a-42f4-83a3-4a18545e1494", "network": "tcp", "tls": { "enabled": true, "server_name": "yahoo.com", "reality": { "enabled": true, "public_key": "2a3aT_u1P5F4zWumg2B4a3Y16zI6o2Qc2o5g2I6p5Tw", "short_id": "0123456789abcdef" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "DE-HETZNER-2", "type": "vless", "server": "116.203.243.204", "server_port": 443, "uuid": "c9020051-137a-42f4-83a3-4a18545e1494", "network": "tcp", "tls": { "enabled": true, "server_name": "yahoo.com", "reality": { "enabled": true, "public_key": "2a3aT_u1P5F4zWumg2B4a3Y16zI6o2Qc2o5g2I6p5Tw", "short_id": "0123456789abcdef" }, "utls": { "enabled": true, "fingerprint": "chrome" } } },
+    { "tag": "DE-HETZNER-3", "type": "vless", "server": "159.69.133.197", "server_port": 443, "uuid": "c9020051-137a-4 "uuid": "c9020051-137a-4
