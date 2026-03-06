@@ -1,0 +1,336 @@
+{
+  "dns": {
+    "queryStrategy": "UseIPv4",
+    "servers": [
+      "8.8.8.8",
+      "8.8.4.4",
+      {
+        "address": "77.88.8.8",
+        "domains": [
+          "geosite:category-ru"
+        ]
+      }
+    ]
+  },
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 10808,
+      "protocol": "socks",
+      "settings": {
+        "auth": "noauth",
+        "udp": true
+      },
+      "sniffing": {
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ],
+        "enabled": true,
+        "routeOnly": false
+      },
+      "tag": "socks"
+    },
+    {
+      "listen": "127.0.0.1",
+      "port": 10809,
+      "protocol": "http",
+      "settings": {
+        "allowTransparent": false
+      },
+      "sniffing": {
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ],
+        "enabled": true,
+        "routeOnly": false
+      },
+      "tag": "http"
+    }
+  ],
+  "log": {
+    "dnsLog": true,
+    "loglevel": "Warning"
+  },
+  "outbounds": [
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "ytn.sbrf-cdn342.ru",
+            "port": 4241,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "fingerprint": "qq",
+          "publicKey": "aCT3PdJs8nghWdaozo1O--_WKfV6K97cjIMlJSnZRQY",
+          "serverName": "sun6-22.userapi.com",
+          "shortId": "111111",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "RU-YT"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.234.59.224",
+            "port": 8443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "fingerprint": "qq",
+          "publicKey": "ATRoFPpyxH23kPCa9dKyLTT_gQ_eAkNtVVRlvPaxBjQ",
+          "serverName": "holodos.vk.com",
+          "shortId": "111111",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "FI-MOST"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.234.59.224",
+            "port": 7443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "fingerprint": "qq",
+          "publicKey": "ATRoFPpyxH23kPCa9dKyLTT_gQ_eAkNtVVRlvPaxBjQ",
+          "serverName": "holodos.vk.com",
+          "shortId": "111111",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "SE-MOST"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "69.12.83.19",
+            "port": 7443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "fingerprint": "qq",
+          "publicKey": "XguLRlc-hWqFhf8-KTxtCE434F6e4Hiqoc5cTBpLxnE",
+          "serverName": "tradingview.com",
+          "shortId": "111111",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "EE-GAME"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "fr.sbrf-cdn342.ru",
+            "port": 4241,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "publicKey": "-8Dc8Dm5YzxVvllu8W5Uc7N9rq27_A3McxYXArNyJQs",
+          "serverName": "dropbox.com",
+          "shortId": "0a381e1fa219",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "FR"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "italy.sbrf-cdn342.ru",
+            "port": 4241,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "publicKey": "-8Dc8Dm5YzxVvllu8W5Uc7N9rq27_A3McxYXArNyJQs",
+          "serverName": "google.com",
+          "shortId": "0a381e1fa219",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "IT"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "hong-kong.sbrf-cdn342.ru",
+            "port": 4241,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ff6190c0-cdcb-46cf-a081-611e50ab9d4b"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "publicKey": "-8Dc8Dm5YzxVvllu8W5Uc7N9rq27_A3McxYXArNyJQs",
+          "serverName": "google.com",
+          "shortId": "0a381e1fa219",
+          "show": false
+        },
+        "tcpSettings": {}
+      },
+      "tag": "HK"
+    },
+    {
+      "protocol": "freedom",
+      "tag": "direct"
+    },
+    {
+      "protocol": "blackhole",
+      "tag": "block"
+    }
+  ],
+  "routing": {
+    "domainMatcher": "hybrid",
+    "domainStrategy": "AsIs",
+    "balancers": [
+      {
+        "tag": "auto",
+        "selector": [
+          "RU-YT",
+          "FI-MOST",
+          "SE-MOST",
+          "EE-GAME",
+          "FR",
+          "IT",
+          "HK"
+        ],
+        "strategy": {
+          "type": "leastPing"
+        },
+        "fallbackTag": "direct",
+        "pingConfig": {
+          "destination": "http://cp.cloudflare.com/",
+          "interval": 15,
+          "timeout": 1000
+        }
+      }
+    ],
+    "rules": [
+      {
+        "type": "field",
+        "protocol": [
+          "bittorrent"
+        ],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "ip": [
+          "geoip:private"
+        ],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "geosite:category-ru"
+        ],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "outboundTag": "auto"
+      }
+    ]
+  }
+}
